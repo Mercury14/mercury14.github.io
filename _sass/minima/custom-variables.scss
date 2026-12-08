@@ -1,1 +1,36 @@
-// Placeholder to allow overriding predefined variables smoothly.
+// Site palette and type, fed into Minima's "auto" skin (light + dark).
+
+$base-font-family: "Source Serif 4", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+$base-font-size:   18px;
+$base-line-height: 1.7;
+$content-width:    760px;
+
+// Light: warm paper, deep ink, ember accent
+$lm-brand-color:           #6b645a;
+$lm-brand-color-light:     #e4dccf;
+$lm-brand-color-dark:      #3a352f;
+$lm-site-title-color:      #1d1a16;
+$lm-text-color:            #1d1a16;
+$lm-background-color:      #f7f3ec;
+$lm-code-background-color: #efe8dc;
+$lm-link-base-color:       #b5461f;
+$lm-link-visited-color:    #b5461f;
+$lm-link-hover-color:      #1d1a16;
+$lm-border-color-01:       #e4dccf;
+$lm-border-color-02:       #d6ccbc;
+$lm-border-color-03:       #b5461f;
+
+// Dark: warm charcoal, parchment text, glowing ember
+$dm-brand-color:           #a39a8c;
+$dm-brand-color-light:     #c9c0b2;
+$dm-brand-color-dark:      #2e2b26;
+$dm-site-title-color:      #f1ebe0;
+$dm-text-color:            #e6dfd3;
+$dm-background-color:      #161512;
+$dm-code-background-color: #22201c;
+$dm-link-base-color:       #f08a5d;
+$dm-link-visited-color:    #f08a5d;
+$dm-link-hover-color:      #f1ebe0;
+$dm-border-color-01:       #2e2b26;
+$dm-border-color-02:       #3b3731;
+$dm-border-color-03:       #f08a5d;

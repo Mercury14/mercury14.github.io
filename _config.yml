@@ -37,7 +37,7 @@ show_excerpts: true
 
 minima:
   # Skins: classic, dark, auto, solarized-light, solarized-dark, solarized
-  skin: classic
+  skin: auto
 
   # Date format (default "%b %-d, %Y"); see https://shopify.github.io/liquid/filters/date/
   #date_format: "%b-%d-%Y"

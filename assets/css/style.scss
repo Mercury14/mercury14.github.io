@@ -3,5 +3,6 @@
 ---
 
 @import
+  "minima/custom-variables", // Site palette; must precede the skin's !default values.
   "minima/skins/{{ site.minima.skin | default: 'classic' }}",
   "minima/initialize";
